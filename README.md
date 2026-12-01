@@ -1,4 +1,10 @@
-<!-- ===================================== -->
+<p align="center">
+  <img src="Muhammad%20Umair%20Khan_%20Data%20Analytics%20Vision.png"
+       alt="Muhammad Umair Khan - Data Analytics Banner"
+       width="100%">
+</p>
+
+<br><!-- ===================================== -->
 <!--      MUHAMMAD UMAIR KHAN PROFILE       -->
 <!-- ===================================== -->
 
